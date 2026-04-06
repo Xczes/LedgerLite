@@ -1,0 +1,9 @@
+## Interface: 120000
+## Title: LedgerLite
+## Notes: Lightweight, zero-overhead gold analytics and CSV exporter.
+## Author: Xcz
+## Version: 1.1.0
+## SavedVariables: LedgerLiteDB
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+
+LedgerLite.lua
